@@ -1,1 +1,252 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แฟ้มสะสมผลงาน (Portfolio) - สมัครงาน</title>
+    <!-- นำเข้าฟอนต์ Prompt จาก Google Fonts ให้ดูทันสมัย -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Prompt', sans-serif;
+        }
 
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+
+        /* ส่วนหัว / โปรไฟล์ */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #ffffff;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-weight: 300;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #ff9800;
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 10px;
+        }
+
+        /* เนื้อหาหลัก */
+        .content {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #1e3c72;
+            border-bottom: 2px solid #2a5298;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        /* ข้อมูลติดต่อ & ทักษะ */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .info-list, .skills-list {
+            list-style: none;
+        }
+
+        .info-list li, .skills-list li {
+            margin-bottom: 10px;
+        }
+
+        .skills-list li span {
+            background: #eef2f5;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            margin: 3px;
+            font-size: 0.9rem;
+        }
+
+        /* ผลงาน / ประวัติ */
+        .card {
+            background: #f9fbfd;
+            border-left: 4px solid #2a5298;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            color: #2c3e50;
+        }
+
+        .card .date {
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            margin-bottom: 8px;
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f4f7f6;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        .btn-contact:hover {
+            background: #219150;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- ส่วนหัวโปรไฟล์ -->
+    <header>
+        <!-- ใส่ URL รูปถ่ายหน้าตรง หรือรูปโปรไฟล์ของคุณใน src -->
+        <img src="https://via.placeholder.com/150" alt="รูปโปรไฟล์" class="profile-img">
+        <h1>นาย สมชาย เข็มกลัด</h1>
+        <p>นักศึกษา ปวช.3 สาขาวิชาช่างไฟฟ้ากำลัง / เทคโนโลยีสารสนเทศ</p>
+        <span class="badge">พร้อมเริ่มงานทันที / ฝึกงาน</span>
+    </header>
+
+    <div class="content">
+        <!-- ข้อมูลส่วนตัว & การติดต่อ -->
+        <section>
+            <h2>ข้อมูลส่วนตัว & การติดต่อ</h2>
+            <div class="grid">
+                <ul class="info-list">
+                    <li><strong>เบอร์โทรศัพท์:</strong> 08X-XXX-XXXX</li>
+                    <li><strong>อีเมล:</strong> somchai.k@email.com</li>
+                    <li><strong>ที่อยู่:</strong> อ.เมือง จ.บุรีรัมย์</li>
+                </ul>
+                <ul class="info-list">
+                    <li><strong>สถานศึกษา:</strong> วิทยาลัยเทคนิค...</li>
+                    <li><strong>เกรดเฉลี่ย (GPAX):</strong> 3.25</li>
+                    <li><strong>LINE ID:</strong> somchai_line</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- จุดเด่น / ประวัติการศึกษา -->
+        <section>
+            <h2>จุดประสงค์การทำงาน</h2>
+            <p>มีความมุ่งมั่นที่จะนำความรู้และทักษะด้าน [ระบุสาขาที่เรียนมา เช่น งานฝึกฝีมือช่าง / งานไอที / งานบัญชี] ที่ได้เรียนมาปฏิบัติงานจริง พร้อมเรียนรู้สิ่งใหม่ๆ และพัฒนาตนเองร่วมกับองค์กรเพื่อสร้างผลงานที่มีคุณภาพ</p>
+        </section>
+
+        <!-- ทักษะความสามารถ -->
+        <section>
+            <h2>ทักษะความสามารถ (Skills)</h2>
+            <ul class="skills-list">
+                <li>
+                    <strong>ทักษะวิชาชีพ:</strong> 
+                    <span>การต่อวงจรไฟฟ้า</span>
+                    <span>ใช้อุปกรณ์วัดไฟ (Multimeter)</span>
+                    <span>อ่านแบบไฟฟ้า</span>
+                </li>
+                <li>
+                    <strong>คอมพิวเตอร์ & โปรแกรม:</strong> 
+                    <span>Microsoft Office (Word, Excel)</span>
+                    <span>AutoCAD เบื้องต้น</span>
+                    <span>การใช้อินเทอร์เน็ตและอีเมล</span>
+                </li>
+                <li>
+                    <strong>ทักษะทั่วไป:</strong> 
+                    <span>การตรงต่อเวลา</span>
+                    <span>การทำงานร่วมกับผู้อื่น</span>
+                    <span>การแก้ไขปัญหาเฉพาะหน้า</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- ประวัติการฝึกงาน / ผลงาน -->
+        <section>
+            <h2>ประสบการณ์ฝึกงาน & ผลงานเด่น</h2>
+            
+            <div class="card">
+                <h3>นักศึกษาฝึกงาน - บริษัท ตัวอย่าง จำกัด</h3>
+                <div class="date">มีนาคม 2025 - พฤษภาคม 2025</div>
+                <p>- ช่วยเหลือพี่เลี้ยงในการตรวจเช็กระบบและซ่อมบำรุงอุปกรณ์ประจำวัน</p>
+                <p>- จัดทำเอกสารสรุปรายการอุปกรณ์และจัดเก็บสต็อกสินค้า</p>
+            </div>
+
+            <div class="card">
+                <h3>โครงการ / กิจกรรมในวิทยาลัย</h3>
+                <div class="date">ปีการศึกษา 2025</div>
+                <p>- ตัวแทนแข่งขันทักษะวิชาชีพ ระดับสถานศึกษา</p>
+                <p>- เข้าร่วมกิจกรรมจิตอาสาซ่อมบำรุงอุปกรณ์ให้ชุมชน</p>
+            </div>
+        </section>
+
+        <!-- ส่วนท้ายสำหรับการติดต่อ -->
+        <section style="text-align: center;">
+            <h2>สนใจร่วมงานหรือสอบถามเพิ่มเติม</h2>
+            <p>สามารถติดต่อผ่านทางโทรศัพท์ หรือส่งข้อความทางอีเมลได้ตลอดเวลาครับ</p>
+            <a href="mailto:somchai.k@email.com" class="btn-contact">ส่งอีเมลหาฉัน</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 แฟ้มสะสมผลงาน สมัครงานระดับ ปวช. | สร้างด้วย HTML & CSS</p>
+    </footer>
+</div>
+
+</body>
+</html>
